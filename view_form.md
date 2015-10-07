@@ -1,5 +1,13 @@
 ## View form
 
+* titulo
+* breadcrumb (array)
+  * href
+  * description
+* formActionAceptar
+* formActionCancelar
+* mensaje (optional)
+
 ### Items
 * id
 * value
@@ -11,7 +19,7 @@
   * readonly
   * date
   * select
-    * options
+    * options (array)
       * label
       * value
   * money
